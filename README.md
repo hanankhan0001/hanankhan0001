@@ -2,7 +2,7 @@
 
 I'm an aspiring data analyst. I use SQL, Power BI, Excel and Python to turn data into clear answers to business questions.
 
-**Open to work:** I'm looking for data analyst roles.
+**Open to work:** I'm looking for data analyst roles. Email me at hanan.khan0004@gmail.com
 
 ## Education
 
